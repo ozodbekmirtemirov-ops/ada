@@ -365,3 +365,24 @@ html, body { overflow-x: hidden; max-width: 100%; }
 .kpi .v { font-size: clamp(17px, 5vw, 21px); }
 .kpi .l { white-space: normal; line-height: 1.25; }
 @media (max-width: 759px) { .kpis .kpi[style*="span 2"] { grid-column: 1 / -1 !important; } .toolbar .btn.sm { flex: 1 1 auto; } .li .s { white-space: normal; } }
+
+/* budget table */
+.budget { padding: 16px; }
+.b-tbl th { background: var(--green); color: #fff; text-align: center; }
+.b-tbl th:first-child { border-radius: 10px 0 0 0; } .b-tbl th:last-child { border-radius: 0 10px 0 0; }
+.b-tbl td { font-size: 14px; text-align: center; }
+.b-tbl td.r { text-align: right; } .b-tbl .b-name { text-align: left; font-weight: 700; } .b-cad { font-size: 13px; color: var(--text2); }
+.b-tbl .b-cash td { background: var(--gold-soft); }
+.b-tbl .b-total td { background: var(--bg2); font-weight: 800; border-top: 2px solid var(--line2); }
+.b-card { border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; margin-bottom: 8px; background: var(--surface); cursor: pointer; }
+.b-card:first-child { background: var(--gold-soft); }
+.b-card b { font-size: 15.5px; }
+.b-line { display: flex; justify-content: space-between; gap: 10px; font-size: 13px; color: var(--text2); margin-top: 5px; }
+.b-line span:first-child { color: var(--text3); flex: none; } .b-line span:last-child { text-align: right; word-break: break-word; }
+.b-total-card { background: var(--green) !important; color: #fff; border: 0; } .b-total-card .b-line span { color: rgba(255,255,255,.8) !important; }
+[data-theme="dark"] .b-total-card { color: #160a0c; }
+.b-partners { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 14px; }
+.b-partner { background: linear-gradient(145deg, #4A0E17, #7A1F2B); color: #fff; border-radius: 14px; padding: 12px; text-align: center; }
+.b-partner span { display: block; font-size: 13px; opacity: .85; font-weight: 600; }
+.b-partner b { display: block; font-size: clamp(14px, 4.2vw, 19px); margin-top: 3px; }
+.b-partner small { opacity: .7; font-size: 11px; }
