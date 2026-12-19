@@ -403,3 +403,10 @@ html, body { overflow-x: clip; max-width: 100%; }
 .b-hint.green { background: #E6F4EA; color: #1E7B3A; } .b-hint.yellow { background: #FFF6D6; color: #8A6A00; }
 .b-hint.orange { background: #FFE9D6; color: #B65A00; } .b-hint.red { background: #FDE3E3; color: #B42318; }
 .b-spent { opacity: .5; }
+
+.daypick { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; margin-top: 6px; }
+.daypick button { height: 38px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface2); font: inherit; font-weight: 600; color: var(--text); cursor: pointer; }
+.daypick button.on { background: var(--green); color: #fff; border-color: var(--green); }
+.rent-sched { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.rent-sched span { font-size: 12.5px; padding: 4px 9px; border-radius: 99px; background: var(--surface); border: 1px solid var(--line); }
+.rent-sched span.ok { background: #E6F4EA; border-color: #B7DFC2; color: #1E7B3A; } .rent-sched span.late { background: #FDE3E3; border-color: #F5B5B5; color: #B42318; }
