@@ -440,3 +440,21 @@ html, body { overflow-x: clip; max-width: 100%; }
 .b-grid td.b-cad { word-break: normal; }
 .b-nowrap { white-space: nowrap; }
 .b-namewrap { display: flex; align-items: center; justify-content: space-between; gap: 6px; } .b-namewrap .b-edit { flex: none; width: 28px; height: 28px; }
+
+/* cash panel above the budget table, same weight as ИТОГ */
+.b-kassa { position: relative; background: linear-gradient(145deg, #9C7A45, #B08D57 55%, #C4A26B); color: #fff; border-radius: 18px; padding: 16px; text-align: center; margin-bottom: 14px; box-shadow: 0 6px 18px rgba(156,122,69,.25); }
+.b-kassa-main span { display: block; font-size: 15px; letter-spacing: .12em; font-weight: 700; opacity: .95; }
+.b-kassa-main b { display: block; font-size: clamp(26px, 7vw, 38px); font-weight: 800; line-height: 1.2; }
+.b-kassa-main small { opacity: .9; font-size: 13px; }
+.b-kassa .b-edit { position: absolute; top: 12px; right: 12px; background: rgba(255,255,255,.22); border-color: rgba(255,255,255,.35); color: #fff; }
+/* rounder, symmetric table */
+.b-grid { border-collapse: separate; border-spacing: 0; border: 1px solid var(--line2); border-radius: 16px; overflow: hidden; width: 100%; }
+.b-grid th, .b-grid td { border: 0; border-right: 1px solid var(--line2); border-bottom: 1px solid var(--line2); text-align: center; }
+.b-grid th { border-right-color: rgba(255,255,255,.18); border-bottom: 0; }
+.b-grid tr > :last-child { border-right: 0; } .b-grid tbody tr:last-child td { border-bottom: 0; }
+.b-grid th:first-child, .b-grid th:last-child { border-radius: 0; }
+.b-grid td.r, .b-grid th.r { text-align: center; }
+.b-grid .b-name { text-align: left; }
+.b-grid tbody tr:nth-child(even):not(.b-total) td { background: var(--surface2); }
+.b-itog { border-radius: 18px; }
+.budget .b-card:first-child { background: var(--surface); }
