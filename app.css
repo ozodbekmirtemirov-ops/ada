@@ -410,3 +410,33 @@ html, body { overflow-x: clip; max-width: 100%; }
 .rent-sched { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
 .rent-sched span { font-size: 12.5px; padding: 4px 9px; border-radius: 99px; background: var(--surface); border: 1px solid var(--line); }
 .rent-sched span.ok { background: #E6F4EA; border-color: #B7DFC2; color: #1E7B3A; } .rent-sched span.late { background: #FDE3E3; border-color: #F5B5B5; color: #B42318; }
+
+/* budget: grid lines, extra day columns, burgundy total panel */
+.b-grid th, .b-grid td { border: 1px solid var(--line2); }
+.b-grid th { border-color: rgba(255,255,255,.18); }
+.b-grid td { font-size: 14.5px; }
+.b-all { color: var(--green); }
+.b-edit { width: 32px; height: 32px; border-radius: 9px; border: 1px solid var(--line2); background: var(--surface); color: var(--green); display: inline-grid; place-items: center; cursor: pointer; }
+.b-edit svg { width: 16px; height: 16px; }
+.b-editcell { width: 44px; }
+.b-actions { display: flex; justify-content: flex-end; margin-top: 8px; }
+.b-itog { margin-top: 14px; padding: 16px; }
+.b-itog span { font-size: 15px; letter-spacing: .1em; text-transform: uppercase; }
+.b-itog b { font-size: clamp(26px, 7vw, 38px) !important; }
+.b-tbl td.r, .b-tbl th.r { white-space: nowrap; }
+.b-days { white-space: nowrap; font-size: 13px; }
+.b-hint { font-size: 11.5px; font-weight: 650; padding: 1px 7px; border-radius: 99px; display: inline-block; margin-top: 2px; }
+.b-hint.green { background: #E6F4EA; color: #1E7B3A; } .b-hint.yellow { background: #FFF6D6; color: #8A6A00; }
+.b-hint.orange { background: #FFE9D6; color: #B65A00; } .b-hint.red { background: #FDE3E3; color: #B42318; }
+.b-spent { opacity: .5; }
+
+.b-grid th { white-space: normal; line-height: 1.25; padding: 10px 6px; font-size: 11.5px; }
+.b-grid td { padding: 9px 7px; }
+.b-grid .b-days { text-align: center; } .b-grid .b-days .b-hint { white-space: normal; max-width: 104px; line-height: 1.2; }
+.b-grid td.b-cad { word-break: break-all; max-width: 120px; font-size: 12.5px; }
+.b-grid .b-name { min-width: 90px; }
+.b-grid td { padding: 8px 5px; font-size: 14px; } .b-editcell { width: 38px; }
+.b-grid .b-days .b-hint { max-width: 96px; }
+.b-grid td.b-cad { word-break: normal; }
+.b-nowrap { white-space: nowrap; }
+.b-namewrap { display: flex; align-items: center; justify-content: space-between; gap: 6px; } .b-namewrap .b-edit { flex: none; width: 28px; height: 28px; }
